@@ -30,7 +30,8 @@ a:hover{color:#ff8c00}
     #galeria img{width:20vw; height:20vw;}
     #tresc img, #tresc video, #mapa{width:60vw; height:auto;}
     #menu{left:20vw;}
-    #naglowek{background-color:#003366;}
+    #naglowek{background-color:#003366; height:20vh;}
+    #miejscenanaglowek{height:20vh;}
     #menu a{color:#FFD700}
     #menu a:hover{color:#ff8c00;; background-color:#A3C1DA;}
 
