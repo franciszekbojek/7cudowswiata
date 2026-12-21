@@ -32,7 +32,7 @@ a:hover{color:#ff8c00}
     #menu{left:30vw;}
     #naglowek{background-color:#003366; height:20vh;}
     #miejscenanaglowek{height:20vh;}
-    #menu a{color:#FFD700}
+    #menu a{color:#FFD700; width:100%;}
     #menu a:hover{color:#ff8c00;; background-color:#A3C1DA;}
 
 }
