@@ -45,6 +45,6 @@ a:hover{color:#ff8c00}
     #naglowek{height:20vh; background-color:#ff8c00;}
     #menu{left:30vw;}
     #miejscenanaglowek{height:20vh;}
-    #menu a{color:#003366;}
+    #menu a{color:#003366; width:100%;}
     #menu a:hover{color:#ff8c00; background-color:#ffd700;}
 }
